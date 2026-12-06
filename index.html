@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A quick festive name game. Check whether you're on the naughty or nice list.">
+    <title>Naughty or Nice?</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <main class="card">
+        <header>
+            <h1>Naughty or Nice?</h1>
+            <p>A festive game. Enter your name to draw a result.</p>
+        </header>
+        <form id="name-form">
+            <div class="name-fields">
+                <label>First name<input name="first" autocomplete="given-name" maxlength="60" required></label>
+                <label>Last name<input name="last" autocomplete="family-name" maxlength="60" required></label>
+            </div>
+            <button type="submit">Check the list</button>
+        </form>
+        <div id="result" class="result" role="status" aria-atomic="true"></div>
+    </main>
+</body>
+</html>
